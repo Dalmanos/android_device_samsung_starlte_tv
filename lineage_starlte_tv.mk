@@ -18,7 +18,7 @@ $(call inherit-product, vendor/lineage/config/common_full_tv.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/product_launched_with_o.mk)
 
 # Inherit device configuration
-$(call inherit-product, $(LOCAL_PATH)/device.mk)
+$(call inherit-product, $(LOCAL_PATH)/device-tv.mk)
 
 # Device identifier, this must come after all inclusions
 PRODUCT_NAME := lineage_starlte_tv

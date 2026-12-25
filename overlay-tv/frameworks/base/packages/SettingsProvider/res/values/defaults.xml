@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <bool name="def_double_tap_to_wake">false</bool>
+    <bool name="def_airplane_mode_on">true</bool>
+    <string name="def_airplane_mode_radios" translatable="false">cell,uwb,wimax</string>
+</resources>
