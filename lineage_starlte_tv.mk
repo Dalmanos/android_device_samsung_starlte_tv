@@ -6,6 +6,9 @@
 # Set before product inheritance so TV-specific defaults apply.
 PRODUCT_IS_ATV := true
 
+# Use only an external display when available.
+WITH_EXTERNAL_DISPLAY_ONLY := true
+
 # Inherit from generic products, most specific first
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 TARGET_SUPPORTS_OMX_SERVICE := false
