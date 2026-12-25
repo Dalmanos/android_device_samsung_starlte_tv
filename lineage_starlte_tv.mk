@@ -3,18 +3,22 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Set before product inheritance so TV-specific defaults apply.
+PRODUCT_IS_ATV := true
+
 # Inherit from generic products, most specific first
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
-$(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
+TARGET_SUPPORTS_OMX_SERVICE := false
+
+# Inherit Android TV and LineageOS TV defaults.
+$(call inherit-product, device/google/atv/products/atv_base.mk)
+$(call inherit-product, vendor/lineage/config/common_full_tv.mk)
 
 # Product API level
 $(call inherit-product, $(SRC_TARGET_DIR)/product/product_launched_with_o.mk)
 
-# Inherit from starlte_tv device
+# Inherit device configuration
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
-
-# Inherit some common Lineage stuff
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Device identifier, this must come after all inclusions
 PRODUCT_NAME := lineage_starlte_tv
@@ -23,4 +27,4 @@ PRODUCT_BRAND := samsung
 PRODUCT_MODEL := SM-G960F
 PRODUCT_MANUFACTURER := samsung
 
-PRODUCT_GMS_CLIENTID_BASE := android-samsung
+PRODUCT_GMS_CLIENTID_BASE := android-droid-tv
