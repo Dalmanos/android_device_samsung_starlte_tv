@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-LOCAL_PATH := $(call my-dir)
+LOCAL_PATH := device/samsung/starlte_tv
 
 PRODUCT_PACKAGE_OVERLAYS += \
     $(LOCAL_PATH)/overlay-tv
@@ -25,4 +25,4 @@ PRODUCT_SYSTEM_SERVER_APPS += \
 PRODUCT_VENDOR_PROPERTIES += \
     ro.com.android.dataroaming=true
 
-$(call inherit-product, $(LOCAL_PATH)/device.mk)
+$(call inherit-product, device/samsung/starlte_tv/device.mk)
