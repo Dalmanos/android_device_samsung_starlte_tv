@@ -11,7 +11,9 @@ WITH_EXTERNAL_DISPLAY_ONLY := true
 
 # Inherit from generic products, most specific first
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
-TARGET_SUPPORTS_OMX_SERVICE := false
+
+# OMX needs to be on for audio to work
+#TARGET_SUPPORTS_OMX_SERVICE := false
 
 # Inherit Android TV and LineageOS TV defaults.
 $(call inherit-product, device/google/atv/products/atv_base.mk)
