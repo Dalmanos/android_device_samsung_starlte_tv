@@ -5,6 +5,12 @@ I integrated microG for google services.
 This is not actively maintained but rather an experiment to see if it actually works also for the S9.
 You can find my latest compile in the [releases page](https://github.com/Dalmanos/android_device_samsung_starlte_tv/releases)
 
+**Install:**
+
+Follow instructions of the [xda thread](https://xdaforums.com/t/rom-s9-s9-note9-unofficial-lineageos-24-0-volte-vowifi-ota-14-09-2026.4763471/) for the phone version of LOS 24, but using the files of this tv version of the release page instead.
+Skip mindthegapps, as microg is already integrated in this build.
+If you are unsure, try to follow the xda thread exactly first, until you get the phone version from there to boot. Then install this tv version, doing a clean install (i.e. wiping data etc.).
+
 **In order to compile:**
 
 - setup LOS 24 sources, see wiki from LineageOS
