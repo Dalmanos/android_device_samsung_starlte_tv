@@ -38,6 +38,7 @@ You can find my latest compile in the [releases page](https://github.com/Dalmano
 - Display is rotated wrongly on smartphone (Lanchon has fix for that)
 - Sometimes there is problems with the connected usb hub (I add a remote with usb)
 - Sometimes audio does not route to external display, unplug plug needed
+- I didn't manage to connect my google account in microG services, stuck on connecting to google servers
 
 **Acknowledgements:**
 - Thanks to @Lanchon for the phone to tv mod
